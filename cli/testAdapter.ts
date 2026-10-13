@@ -27,7 +27,7 @@ process.on('uncaughtException', handleError)
 checkArguments(process.argv)
 
 function getTimestamp30MinutesAgo() {
-  return Math.trunc(Date.now() / 1000) - 60 * 60 * 2.5
+  return Math.trunc(Date.now() / 1000) //- 60 * 60 * 2.5
 }
 
 
